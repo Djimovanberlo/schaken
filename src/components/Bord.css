@@ -1,0 +1,6 @@
+.bord {
+  width: fit-content;
+  display: grid;
+  grid-template-columns: repeat(8, 50px);
+  border: 10px solid LightSalmon;
+}

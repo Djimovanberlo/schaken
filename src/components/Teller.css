@@ -1,0 +1,23 @@
+.teller {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.teller__vak {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  height: 50px;
+  width: 50px;
+  border: 5px solid teal;
+  font-size: 30px;
+}
+
+.teller__vak p {
+  margin: 0;
+}
+
+.teller__stuk {
+  font-size: 24px;
+}

@@ -1,0 +1,21 @@
+.vakje {
+  display: grid;
+  place-content: center;
+  box-sizing: border-box;
+  height: 50px;
+  width: 50px;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+}
+
+/* Teal rand = speciaal stuk, zoals de dam in dammen */
+.vakje--schaak {
+  border: 5px solid teal;
+}
+
+.vakje__stuk {
+  font-size: 32px;
+  /* Dun zwart randje zodat geel en paars ook op wit leesbaar zijn */
+  -webkit-text-stroke: 1px #000000;
+}
